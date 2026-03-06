@@ -1,0 +1,71 @@
+[region]
+office = "ECARO"
+
+[folders]
+main = "."
+aux_files = "aux_files"
+dbfs_root_folder = "/dbfs/FileStore/Helix/etls/ROs"
+data_in = "data_in"
+data_out = "data_out"
+
+[data_in_subfolders]
+new_uis_api = "new_uis_api"
+hiv = "HIV"
+oecd_cwd = "OECD_CWD"
+cosi = "COSI"
+cp = "UNICEF CP Indicators"
+uis_estimates = "UIS_ESTIMATES"
+enoc_membership = "ENOC Membership"
+immunization = "Immunization_district_coverage"
+data_dict = "data_dictionary"
+bdds_data = "bdds_data"
+
+[data_out_subfolders]
+raw = "data_raw/"
+trans = "data_transformed/"
+
+
+[filenames]
+country_codes_from_UN = "world_country_codes.tsv"
+country_codes = "world_country_codes_RO.csv"
+# ETL files
+duplicates = "check_dupli_df.csv"
+ind_dict = "indicator_dictionary_TM_v8.xlsx"
+etl_out = "TMEE_ETL_out"
+etl_log = "etl_print_out.txt"
+last_uploaded_data = "TMEE_ETL_online"
+# data_in subfolders files
+new_uis_codes = "new_uis_codes.csv"
+hiv_estimates = "HIV_Epidemiology_Children_Adolescents_2024.xlsx"
+cwdd_2025 = "child-well-being-dashboard-data_2025.xlsx"
+cwdd_2023 = "child-well-being-dashboard-data_2023.xlsx"
+cosi_r3_5 = "COSI_data_R3-5.xlsx"
+cp_adults_ps_nec = "PT_ADLT_PS_NEC.csv"
+cp_girls_married = "PT_F_15-19_MRD.csv"
+cp_boys_married = "PT_M_15-19_MRD.csv"
+cp_child_labour = "PT_CHLD_5-17_LBR_ECON.csv"
+completion_rates_2024 = "completion_rates_estimates_2024.csv"
+oos_number_2024 = "OOS_number_estimates_2024.csv"
+oos_rates_2024 = "OOS_rates_estimates_2024.csv"
+cr_enoc_member = "CR_ENOC_MEMBER.xlsx"
+imm_cov = "IMMUNIZATION_COVERAGE.xlsx"
+raw_bdds_data = "raw_bdds_data.csv"
+
+
+[pipeline]
+sharepoint = true
+
+[urls]
+sdmx_idw_codelist = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/"
+sdmx_registry_url = "https://sdmx.data.unicef.org/"
+
+[sharepoint]
+url = "https://unicef.sharepoint.com/teams/DAPM-Analytics/"
+client_id = "eea9ba8c-b408-4411-b44e-a60d6a5db366"
+folder = "/Shared Documents/ECARO_TM_ETL/"
+
+[warehouse]
+dataflow_id = "TRANSMONEE"
+dataflow_version = "1.0"
+dsd_name = "TMEE"
+indicator_codelist = "ECARO/CL_INDICATORS_TRANSMONEE"

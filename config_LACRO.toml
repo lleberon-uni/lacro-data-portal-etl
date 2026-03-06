@@ -1,0 +1,100 @@
+[region]
+office = "LACRO"
+
+# [save_files]
+# ext = ".csv"
+# sep = "|"
+
+[folders]
+main = "."
+aux_files = "aux_files"
+dbfs_root_folder = "/dbfs/FileStore/Helix/etls/ROs"
+data_in = "data_in"
+data_out = "data_out"
+
+[data_in_subfolders]
+# new_uis_api = "new_UIS_api"
+# hiv = "HIV"
+# oecd_cwd = "OECD_CWD"
+# cosi = "COSI"
+cp = "UNICEF CP Indicators"
+uis_estimates = "UIS_ESTIMATES"
+# enoc_membership = "ENOC Membership"
+# immunization = "Immunization_district_coverage"
+data_dict = "data_dictionary"
+bdds_data = "bdds_data"
+nutrition_country_data = "nutrition_country_data"
+WHO_mortality_database = "WHO_mortality_database"
+UNODC_homicide_database = "UNODC_homicide_database"
+UNESCO_WIDE = "UNESCO_WIDE"
+
+[data_out_subfolders]
+raw = "data_raw/"
+trans = "data_transformed/"
+
+[aux_files_subfolders]
+reg_codes = "regional_codes"
+codelists = "codelists"
+
+[filenames]
+country_codes_from_UN = "world_country_codes.tsv"
+country_codes = "world_country_codes_RO.csv"
+region_codes_Helix = "Helix_LAC_regions.csv"
+region_codes_WHO = "WHO_LAC_regions.csv"
+geo_codelist = "CL_LACRO_REF_AREAS_with_regions.csv"
+# ETL files
+duplicates = "check_dupli_df.csv"
+etl_out = "LACRO_ETL_out"
+etl_log = "etl_print_out.txt"
+last_uploaded_data = "LACRO_ETL_online"
+check_indicators = "check_indicators.xlsx"
+# data_in subfolders files
+# ind_dict = "indicator_dictionary_TM_v8.xlsx"
+ind_dict = "indicator_dictionary_LACRO.xlsx"
+new_uis_codes = "new_uis_codes.csv"
+unesco_indicator_metadata = "UNESCO_UIS_indicator_metadata"
+# hiv_estimates = "HIV_Epidemiology_Children_Adolescents_2024.xlsx"
+# cwdd_2025 = "child-well-being-dashboard-data_2025.xlsx"
+# cwdd_2023 = "child-well-being-dashboard-data_2023.xlsx"
+# cosi_r3_5 = "COSI_data_R3-5.xlsx"
+# cp_adults_ps_nec = "PT_ADLT_PS_NEC.csv"
+# cp_girls_married = "PT_F_15-19_MRD.csv"
+# cp_boys_married = "PT_M_15-19_MRD.csv"
+# cp_child_labour = "PT_CHLD_5-17_LBR_ECON.csv"
+completion_rates_2024 = "completion_rates_estimates_2024.csv"
+oos_number_2024 = "OOS_number_estimates_2024.csv"
+oos_rates_2024 = "OOS_rates_estimates_2024.csv"
+# cr_enoc_member = "CR_ENOC_MEMBER.xlsx"
+# imm_cov = "IMMUNIZATION_COVERAGE.xlsx"
+# raw_bdds_data = "raw_bdds_data.csv"
+jme_database_source = "jme_database_source_2025.xlsx"
+homicide_number_rate = "data_cts_intentional_homicide.xlsx"
+wide_indicators = "1751881236-wide_2025_june.csv"
+wide_meta = "1621927549-widemetadata2021-01-29.csv"
+
+[special_indicators]
+## Indicators not read into the consolidated data
+# ind_list_to_excl = ["DM_POP_TOT_AGE", "DM_COMP_POP"]
+ind_list_to_excl = []
+## Indicators for which duplicated (country [REF_AREA], year [TIME_PERIOD], value [OBS_VALUE]) exists in UNICEF Indicator Data Warehouse, we filter on column "DATA_SOURCE_PRIORITY" to select only the priority ones = 1.
+ind_dict_filter = {"NT_ANT_WHZ_NE2" = {"DATA_SOURCE_PRIORITY:Data source priority" = "1"}, "NT_ANT_WAZ_NE2" = {"DATA_SOURCE_PRIORITY:Data source priority" = "1"}, "NT_ANT_HAZ_NE2" = {"DATA_SOURCE_PRIORITY:Data source priority" = "1"}, "NT_ANT_WHZ_PO2" = {"DATA_SOURCE_PRIORITY:Data source priority" = "1"}}
+
+[pipeline]
+sharepoint = false
+
+[urls]
+sdmx_idw_codelist = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/"
+sdmx_registry_url = "https://sdmx.data.unicef.org/"
+
+[sharepoint]
+# url = "https://unicef.sharepoint.com/teams/DAPM-Analytics/"
+# client_id = "eea9ba8c-b408-4411-b44e-a60d6a5db366"
+# folder = "/Shared Documents/ECARO_TM_ETL/"
+
+[warehouse]
+agency = "UNICEF_LACRO"
+dataflow_id = "LACRO_DATA_PORTAL_TEST"
+dataflow_version = "1.0"
+dsd_key_internal = "LACRO_DATA_PORTAL_TEST"
+indicator_codelist = "UNICEF_LACRO/CL_LACRO_INDICATORS"
+ref_area_codelist = "UNICEF_LACRO/CL_LACRO_REF_AREAS"

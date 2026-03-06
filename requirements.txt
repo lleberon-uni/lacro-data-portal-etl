@@ -1,0 +1,15 @@
+roman
+openpyxl
+Office365-REST-Python-Client
+beautifulsoup4
+nltk
+pandas_datareader
+requests_cache
+pandasdmx
+sdmx1
+fuzzywuzzy
+xmltodict
+eurostat
+pandas
+tomli
+python-dotenv

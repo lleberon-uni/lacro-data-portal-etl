@@ -1,0 +1,34 @@
+code,name,description,parent_id
+LAC,Latin America and the Caribbean,,
+UNSD_LAC,UN Statistical Division - Latin America and the Caribbean,,UNICEFREG
+UIS_ECLAC_LA,UNESCO UIS - ECLAC: Latin America (UNSDCode:98302),,
+UIS_ESCAP_LAC,UNESCO UIS - ESCAP: Latin America (LAC) (UNSDCode:98424),,
+UIS_LAC,UNESCO UIS - UIS: Latin America and the Caribbean,,
+UIS_MDG_LA,UNESCO UIS - MDG: Latin America,,
+UIS_MDG_LACARIB,UNESCO UIS - MDG: Latin America and the Caribbean,,
+UIS_CCA,UNESCO UIS - UIS: Caribbean and Central America,,
+UIS_MDG_CARIB,UNESCO UIS - MDG: Caribbean,,
+UIS_ECLAC_ALL,UNESCO UIS - ECLAC: All countries (UNSDCode:98300),,
+UIS_ECLAC_C,UNESCO UIS - ECLAC: Carribean (UNSDCode:98301),,
+UNICEF_LACR_OPS,LACR (operational region),,UNICEF_OPS_REG_GLOBAL
+SDGRC_ECLAC_ALL,SDGRC - ECLAC,,SDGRC
+SDGRC_ECLAC_LA,SDGRC - ECLAC Latin America,,SDGRC
+SDGRC_ECLAC_CARIBBEAN,SDGRC - ECLAC Caribbean,,SDGRC
+SDGRC_ESCAP_LATIN_AMERICA,SDGRC - ESCAP Latin America (LAC),,SDGRC
+419,IAEG-SDGs - Latin America and the Caribbean,,19
+5,IAEG-SDGs - South America,,419
+13,IAEG-SDGs - Central America,,419
+420,IAEG-SDGs - Latin America,,
+29,IAEG-SDGs - Caribbean,,419
+UNICEF_LAC,Latin America and the Caribbean,,UNICEFREPREGGLOBAL
+UNICEF_LACRO,Latin America and the Caribbean,,UNICEF_PROG_REG_GLOBAL
+UNSDG_LAC,UN SDG - Latin America and the Caribbean,,UNSDG_REGION_GLOBAL
+UNSDG_CARIBBEAN,UN SDG - Caribbean,,UNSDG_LAC
+UNSDG_CENTRALAMR,UN SDG - Central America,,UNSDG_LAC
+UNSDG_SOUTHAMR,UN SDG - South America,,UNSDG_LAC
+UNDEV_419,UNDEV - Latin America and the Caribbean,,UNDEV_LD
+UNDEV_005,UNDEV - South America,,UNDEV_419
+UNDEV_013,UNDEV - Central America,,UNDEV_419
+UNDEV_029,UNDEV - Caribbean,,UNDEV_419
+WB_LAC,WB - Latin America and the Caribbean,,WB_REG_GLOBAL
+UNFPA_LAC,UNFPA - Latin America and the Caribbean,,UNFPA_REGIONS

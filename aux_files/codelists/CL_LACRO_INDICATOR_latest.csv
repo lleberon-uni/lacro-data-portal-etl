@@ -1,0 +1,293 @@
+POP_DEMO,Demographics,
+HEALTH_ADO,Adolescent health,
+HEALTH_MAT,"Maternal, newborn and child health",
+HEALTH_HIV,HIV and AIDS,
+HEALTH_IMM,Immunization,
+HEALTH_NUT,Nutrition,
+HEALTH_SYS,Health system,
+ECD_DEV,Developmentally on track,
+SOCPOL_SPEND,Public spending on children,
+SOCPOL_PROT_SYS,Social protection systems,
+WASH_WA,Water,
+WASH_S,Sanitation,
+WASH_H,Hygiene,
+EDU_ACCESS,Education access and participation,
+EDU_QUAL,Learning quality and skills,
+EDU_SYS,Education system and infrastructure,
+POV_POV_IND,Poverty indicators,
+ECON_ECON,Economy,
+CEED_ENV,Environment,
+CEED_ENERGY,Energy,
+INCL_DISCR,Discrimination,
+INCL_DISAB,Disability,
+STATSPLANS_CHLD_DATA,Data on children,
+CP_VIOL,Violence and safety,
+CP_MARR,Child marriage,
+CP_WORK,Child labour,
+CP_BIRTH,Birth registration and identity,
+CP_JUSTICE,Justice for children,
+GENDER_GOV,Governance,
+GENDER_WORK,Unpaid work,
+GENDER_EMPOW,Empowerment,
+DM_BRTS,Number of births in thousands (UN DESA),POP_DEMO
+DM_FRATE_TOT,Total fertility rate (UN DESA),POP_DEMO
+FT_SP_DYN_ADKL,Adolescent birth rate - SDG 3.7.2,HEALTH_ADO
+DM_LIFE_EXP,Life expectancy at birth,POP_DEMO
+CME_MRY0,Infant mortality rate - SDG 3.2.1,HEALTH_MAT
+CME_MRY0T4,Under-five mortality rate - SDG 3.2.1,HEALTH_MAT
+CME_MRM0,Neonatal mortality rate - SDG 3.2.2,HEALTH_MAT
+MNCH_MMR,Maternal mortality ratio - SDG 3.1.1,HEALTH_MAT
+HT_SH_HIV_INCD,"Number of new HIV infections per 1,000 uninfected population - SDG 3.3.1",HEALTH_HIV
+HT_SH_SUD_ALCOL,Prevalence of alcohol use disorders among persons aged 15 years and older - SDG 3.5.2,HEALTH_ADO
+MNCH_SAB_15-49,Percentage of births attended by skilled health personnel (mother's age 15-49 years) - SDG 3.1.2,HEALTH_MAT
+HVA_PMTCT_ARV_CVG,Percentage of pregnant women living with HIV receiving effective ARVs for PMTCT (excludes single-dose nevirapine),HEALTH_HIV
+MNCH_ANC4_15-49,Antenatal care 4+ visits - percentage of women (15-49 years) who received antenatal care at least four times during their last pregnancy,HEALTH_MAT
+MNCH_PNCMOM,Postnatal care for mothers - percentage of women who received postnatal care within 2 days of giving birth,HEALTH_MAT
+MNCH_PNEUCARE,Careseeking for ARI - percentage of children (under 5 years) with acute respiratory infection symptoms whom advice or treatment was sought from a health facility or provider,HEALTH_MAT
+IM_DTP3,Percentage of surviving infants who received the 3rd dose of DTP-containing vaccine (DTP3) - SDG 3.b.1,HEALTH_IMM
+IM_MCV2,Percentage of children who received the 2nd dose of measles-containing vaccine (MCV2) - SDG 3.b.1,HEALTH_IMM
+HT_SDG_PM25,Annual mean concentration of particles PM2.5 (ug/m3) - SDG 11.6.2,CEED_ENV
+NT_BF_EIBF,Percentage of children born in the last 24 months who were put to the breast within one hour of birth,HEALTH_NUT
+NT_BF_EXBF,Percentage of infants (under 6 months) who are exclusively breastfed,HEALTH_NUT
+NT_CF_MAD,Percentage of children (6-23 months) who consumed a minimum acceptable diet during the previous day,HEALTH_NUT
+NT_ANT_WHZ_PO2_MOD,Overweight prevalence (weight-for-height >+2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (JME modeled estimate) - SDG 2.2.2,HEALTH_NUT
+NT_ANT_HAZ_NE2_MOD,Stunting prevalence (height-for-age <-2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (JME modeled estimate) - SDG 2.2.1,HEALTH_NUT
+ECD_CHLD_24-59M_ADLT_SRC,Percentage of children (24-59 months) with whom any adult household member has engaged in 4 or more activities to provide early stimulation and responsive care in the last 3 days,ECD_DEV
+HT_SH_XPD_CHEX_GD_ZS,Current health expenditure (% of GDP),SOCPOL_SPEND
+HT_SH_XPD_GHED_GE_ZS,Domestic general government health expenditure (% of general government expenditure),SOCPOL_SPEND
+HT_SH_XPD_GHED_CH_ZS,Domestic general government health expenditure (% of current health expenditure),SOCPOL_SPEND
+CME_TMY0T4,Number of under-five deaths - SDG 3.2.1,HEALTH_MAT
+CME_SBR,Stillbirth rate,HEALTH_MAT
+CME_PND,Neonatal deaths (% of under-five deaths),HEALTH_MAT
+MNCH_CSEC_15-49,C-section rate - percentage of deliveries by caesarean section (mother's age 15-49 years),HEALTH_MAT
+MNCH_INSTDEL_15-49,Institutional deliveries - percentage of deliveries in a health facility (mother's age 15-49 years),HEALTH_MAT
+MNCH_BIRTH18,Early childbearing - percentage of women (20-24 years) who gave birth before age 18,HEALTH_ADO
+IM_MCV1,Percentage of surviving infants who received the 1st dose of measles-containing vaccine (MCV1),HEALTH_IMM
+HT_SH_STA_ANEM,Percentage of women (15-49 years) with anaemia - SDG 2.2.3,HEALTH_NUT
+HT_SH_STA_ANEM_NPRG,Percentage of non-pregnant women (15-49 years) with anaemia - SDG 2.2.3,HEALTH_NUT
+HT_SH_STA_ANEM_PREG,Percentage of pregnant women (15-49 years) with anaemia - SDG 2.2.3,HEALTH_NUT
+HT_SH_PRV_SMOK,Age-standardized prevalence of current tobacco use among persons aged 15 years and older - SDG 3.a.1,HEALTH_ADO
+HVA_PED_ART_NUM,Reported number of children (0-14 years) receiving antiretroviral treatment,HEALTH_HIV
+HVA_PED_ART_CVG,Percentage of children (0-14 years) living with HIV and receiving antiretroviral therapy,HEALTH_HIV
+HVA_PREV_KNOW,Percentage of young people (15-24 years) with comprehensive and correct knowledge of HIV,HEALTH_HIV
+HVA_PREV_STIGMA,Percentage of people (15-49 years) expressing discriminatory attitudes towards people living with HIV,HEALTH_HIV
+WS_PPL_W-SM,Percentage of population using safely managed drinking water services - SDG 6.1.1,WASH_WA
+WS_PPL_S-SM,Percentage of population using safely managed sanitation services - SDG 6.2.1,WASH_S
+WS_PPL_H-B,Percentage of population with a handwashing facility with soap and water available at home - SDG 6.2.1,WASH_H
+EDUNF_NERA_L1_UNDER1,"Participation in organized learning (adjusted net enrolment rate, one year before official primary entry age - administrative data) - SDG 4.2.2",EDU_ACCESS
+EDUNF_NARA_L1_UNDER1,"Participation in organized learning (adjusted net attendance rate, one year before official primary entry age - household survey data) - SDG 4.2.2",EDU_ACCESS
+EDU_SDG_STU_L1_GLAST_REA,Percentage of students at the end of primary education reaching minimum proficiency in reading - SDG 4.1.1,EDU_QUAL
+EDU_SDG_STU_L1_GLAST_MAT,Percentage of students at the end of primary education reaching minimum proficiency in math - SDG 4.1.1,EDU_QUAL
+EDU_SDG_STU_L2_GLAST_REA,Percentage of students at the end of lower secondary education reaching minimum proficiency in reading - SDG 4.1.1,EDU_QUAL
+EDU_SDG_STU_L2_GLAST_MAT,Percentage of students at the end of lower secondary education reaching minimum proficiency in math - SDG 4.1.1,EDU_QUAL
+EDUNF_CR_L1,"Completion rate, primary education - SDG 4.1.2",EDU_ACCESS
+EDUNF_CR_L2,"Completion rate, lower secondary education - SDG 4.1.2",EDU_ACCESS
+EDUNF_CR_L3,"Completion rate, upper secondary education - SDG 4.1.2",EDU_ACCESS
+EDUNF_OFST_L1,Number of out-of-school children of primary school age (UNESCO),EDU_ACCESS
+EDUNF_ROFST_L1,Out-of-school rate for children of primary school age (UNESCO),EDU_ACCESS
+EDUNF_OFST_L2,Number of out-of-school adolescents of lower secondary school age (UNESCO),EDU_ACCESS
+EDUNF_ROFST_L2,Out-of-school rate for adolescents of lower secondary school age (UNESCO),EDU_ACCESS
+EDUNF_OFST_L3,Number of out-of-school youth of upper secondary school age (UNESCO),EDU_ACCESS
+EDUNF_ROFST_L3,Out-of-school rate for youth of upper secondary school age (UNESCO),EDU_ACCESS
+EDU_SDG_YOUTH_NEET,"Percentage of youth (15-24 years) not in education, employment or training - SDG 8.6.1",EDU_ACCESS
+EDU_SDG_PRYA,Participation rate of youth and adults in formal and non-formal education and training - SDG 4.3.1,EDU_ACCESS
+EDU_FIN_EXP_PT_GDP,Government expenditure on education (% of GDP),SOCPOL_SPEND
+EDU_FIN_EXP_PT_TOT,Government expenditure on education (% of total government expenditure),SOCPOL_SPEND
+EDU_SDG_SCH_L1,Percentage of primary schools with access to adapted infrastructure and materials for students with disabilities - SDG 4.a.1,EDU_SYS
+EDU_SDG_SCH_L2,Percentage of lower secondary schools with access to adapted infrastructure and materials for students with disabilities - SDG 4.a.1,EDU_SYS
+EDU_SDG_SCH_L3,Percentage of upper secondary schools with access to adapted infrastructure and materials for students with disabilities - SDG 4.a.1,EDU_SYS
+WS_SCH_H-B,Percentage of schools with basic hygiene services - SDG 4.a.1,EDU_SYS
+WS_SCH_S-B,Percentage of schools with basic sanitation services - SDG 4.a.1,EDU_SYS
+WS_SCH_W-B,Percentage of schools with basic drinking water services - SDG 4.a.1,EDU_SYS
+EDU_SDG_QUTP_L02,Percentage of teachers with the minimum required qualifications in pre-primary education - SDG 4.c.1,EDU_QUAL
+EDU_SDG_QUTP_L1,Percentage of teachers with the minimum required qualifications in primary education - SDG 4.c.1,EDU_QUAL
+EDU_SDG_QUTP_L2,Percentage of teachers with the minimum required qualifications in lower secondary education - SDG 4.c.1,EDU_QUAL
+EDU_SDG_QUTP_L3,Percentage of teachers with the minimum required qualifications in upper secondary education - SDG 4.c.1,EDU_QUAL
+EDUNF_EA_L2T8,Educational attainment (ISCED 2 or higher),EDU_ACCESS
+EDUNF_OFST_L1_UNDER1,Number of out-of-school children one year younger than the official entry age to primary education (UNESCO),EDU_ACCESS
+EDUNF_ROFST_L1_UNDER1,Out-of-school rate for children one year younger than the official entry age to primary education (UNESCO),EDU_ACCESS
+ED_ANAR_L1,Adjusted net attendance rate for children of primary school age,EDU_ACCESS
+ED_ANAR_L2,Adjusted net attendance rate for adolescents of lower secondary school age,EDU_ACCESS
+ED_ANAR_L3,Adjusted net attendance rate for youth of upper secondary school age,EDU_ACCESS
+EDU_SE_ACS_INTNT_L1,Percentage of primary schools with access to the internet for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_INTNT_L2,Percentage of lower secondary schools with access to the internet for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_INTNT_L3,Percentage of upper secondary schools with access to the internet for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_CMPTR_L1,Percentage of primary schools with access to computers for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_CMPTR_L2,Percentage of lower secondary schools with access to computers for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_CMPTR_L3,Percentage of upper secondary schools with access to computers for pedagogical purposes - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_ELECT_L1,Percentage of primary schools with access to electricity - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_ELECT_L2,Percentage of lower secondary schools with access to electricity - SDG 4.a.1,EDU_SYS
+EDU_SE_ACS_ELECT_L3,Percentage of upper secondary schools with access to electricity - SDG 4.a.1,EDU_SYS
+EDU_SE_TOT_GPI_L1_REA,Adjusted gender parity index for students at the end of primary education achieving a minimum proficiency level in reading - SDG 4.5.1,EDU_QUAL
+EDU_SE_TOT_GPI_L2_REA,Adjusted gender parity index for students at the end of lower secondary education achieving a minimum proficiency level in reading - SDG 4.5.1,EDU_QUAL
+EDU_SE_TOT_GPI_L1_MAT,Adjusted gender parity index for students at the end of primary education achieving a minimum proficiency level in mathematics - SDG 4.5.1,EDU_QUAL
+EDU_SE_TOT_GPI_L2_MAT,Adjusted gender parity index for students at the end of lower secondary education achieving a minimum proficiency level in mathematics - SDG 4.5.1,EDU_QUAL
+EDU_SE_AGP_CPRA_L1,Adjusted gender parity index for primary education completion rate - SDG 4.5.1,EDU_ACCESS
+EDU_SE_AGP_CPRA_L2,Adjusted gender parity index for lower secondary education completion rate - SDG 4.5.1,EDU_ACCESS
+EDU_SE_AGP_CPRA_L3,Adjusted gender parity index for upper secondary education completion rate - SDG 4.5.1,EDU_ACCESS
+EDU_SE_GPI_PART,Adjusted gender parity index for participation rate of youth and adults in formal and non-formal education and training in the previous 12 months - SDG 4.5.1,EDU_ACCESS
+EDU_SE_GPI_PTNPRE,Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age) - SDG 4.5.1,EDU_ACCESS
+ECD_CHLD_36-59M_EDU-PGM,Percentage of children (3-4 years) attending an early childhood education programme,EDU_ACCESS
+PV_SI_POV_DAY1,Percentage of population below international poverty line - SDG 1.1.1,POV_POV_IND
+PV_SDG_SI_POV_NAHC,Percentage of population living below the national poverty line - SDG 1.2.1,POV_POV_IND
+PV_SD_MDP_MUHC,Percentage of population living in multidimensional poverty - SDG 1.2.2,POV_POV_IND
+WS_PPL_W-B,Percentage of population using basic drinking water services,WASH_WA
+WS_PPL_S-B,Percentage of population using basic sanitation services,WASH_S
+PV_SI_COV_BENFTS,Percentage of population covered by at least one social protection benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_LMKT,Percentage of population covered by labour market programs - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_SOCAST,Percentage of population covered by social assistance programs - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_SOCINS,Percentage of population covered by social insurance programs - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_WKINJRY,Percentage of employed population covered in the event of work injury - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_CHLD,Percentage of children/households receiving child/family cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_DISAB,Percentage of population with severe disabilities receiving disability cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_MATNL,Percentage of mothers with newborns receiving maternity cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_POOR,Percentage of poor population receiving social assistance cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_UEMP,Percentage of unemployed persons receiving unemployment cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_VULN,Percentage of vulnerable population receiving social assistance cash benefit - SDG 1.3.1,SOCPOL_PROT_SYS
+PV_SI_COV_PENSN,Percentage of population above statutory pensionable age receiving a pension - SDG 1.3.1,SOCPOL_PROT_SYS
+DM_SP_POP_BRTH_MF,Sex ratio at birth,POP_DEMO
+EC_NY_GDP_MKTP_KD_ZG,GDP growth (annual %),ECON_ECON
+EC_GR_G14_GDP,Total government revenue (budgetary central government) (% of GDP) - SDG 17.1.1,ECON_ECON
+EC_NY_GDP_PCAP_PP_CD,"GDP per capita, PPP (current international $)",ECON_ECON
+EC_NY_GNP_PCAP_CD,"GNI per capita, Atlas method (current US$)",ECON_ECON
+EC_GC_DOD_TOTL_GD_ZS,Total central government debt (% of GDP),ECON_ECON
+EC_SI_POV_GINI,Gini Index (World Bank estimate),ECON_ECON
+GN_MTNTY_LV_BNFTS,Provision of paid maternity leave (ILO standards),SOCPOL_PROT_SYS
+GN_PTNTY_LV_BNFTS,Provision of paid paternity leave (of any length),SOCPOL_PROT_SYS
+EC_YOUTH_UNE_RT,Youth unemployment rate (15-29 years) - SDG 8.5.2,ECON_ECON
+CR_SH_AAP_ASMORT,Age-standardized mortality rate attributed to ambient air pollution - SDG 3.9.1,CEED_ENV
+CR_SH_HAP_ASMORT,Age-standardized mortality rate attributed to household air pollution - SDG 3.9.1,CEED_ENV
+CR_SH_STA_ASAIRP,Age-standardized mortality rate attributed to household and ambient air pollution - SDG 3.9.1,CEED_ENV
+CR_EG_EGY_CLEAN,Percentage of population with primary reliance on clean fuels and technology - SDG 7.1.2,CEED_ENERGY
+CR_EG_ACS_ELEC,Percentage of population with access to electricity - SDG 7.1.1,CEED_ENERGY
+CR_VC_VOV_GDSD,Percentage of population reporting having felt discriminated against - SDG 10.3.1,INCL_DISCR
+CR_VC_VOV_GDSD_PD,Percentage of persons with disability reporting having felt discriminated against - SDG 10.3.1,INCL_DISAB
+CR_SG_STT_FPOS,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics - SDG 17.18.2,STATSPLANS_CHLD_DATA
+CR_SG_STT_NSDSFND,Countries with national statistical plans that are fully funded - SDG 17.18.3,STATSPLANS_CHLD_DATA
+CR_SG_STT_NSDSIMPL,Countries with national statistical plans that are under implementation - SDG 17.18.3,STATSPLANS_CHLD_DATA
+CR_SG_STT_NSDSFDGVT,Countries with national statistical plans with funding from government - SDG 17.18.3,STATSPLANS_CHLD_DATA
+CR_SG_STT_NSDSFDDNR,Countries with national statistical plans with funding from donors - SDG 17.18.3,STATSPLANS_CHLD_DATA
+CR_SG_STT_NSDSFDOTHR,Countries with national statistical plans with funding from others - SDG 17.18.3,STATSPLANS_CHLD_DATA
+CR_SG_REG_CENSUSN,Countries that have conducted at least one population and housing census in the last 10 years - SDG 17.19.2,STATSPLANS_CHLD_DATA
+PT_F_PS-SX_V_PTNR_12MNTH,Percentage of ever-partnered women and/or girls (15 years and older) subjected to physical or sexual violence by a current or former intimate partner in the previous 12 months - SDG 5.2.1,CP_VIOL
+PT_VC_SNS_WALN,Percentage of population that feel safe walking alone around the area they live - SDG 16.1.4,CP_VIOL
+PT_CHLD_1-14_PS-PSY-V_CGVR,Percentage of children (1-14 years) who experienced any physical punishment and/or psychological aggression by caregivers - SDG 16.2.1,CP_VIOL
+PT_F_18-29_SX-V_AGE-18,Percentage of women (18-29 years) who experienced sexual violence by age 18 years - SDG 16.2.3,CP_VIOL
+PT_M_18-29_SX-V_AGE-18,Percentage of men (18-29 years) who experienced sexual violence by age 18 years - SDG 16.2.3,CP_VIOL
+PT_ST_13-15_BUL_30-DYS,Percentage of students (13-15 years) who reported being bullied on 1 or more days in the past 30 days,CP_VIOL
+PT_F_15-19_MRD,Percentage of girls (15-19 years) who are currently married or in union,CP_MARR
+PT_M_15-19_MRD,Percentage of boys (15-19 years) who are currently married or in union,CP_MARR
+PT_F_20-24_MRD_U15,Percentage of women (20-24 years) married or in union before age 15 - SDG 5.3.1,CP_MARR
+PT_F_20-24_MRD_U18,Percentage of women (20-24 years) married or in union before age 18 - SDG 5.3.1,CP_MARR
+PT_CHLD_5-17_LBR_ECON-HC,Percentage of children (5-17 years) engaged in child labour (economic activities and household chores) - SDG 8.7.1,CP_WORK
+PT_CHLD_Y0T4_REG,Percentage of children (under 5 years) whose births have been registered with a civil authority - SDG 16.9.1,CP_BIRTH
+PP_SG_REG_BRTH90N,Countries with birth registration data that are at least 90 percent complete - SDG 17.19.2,CP_BIRTH
+PP_SG_REG_DETH75N,Countries with death registration data that are at least 75 percent complete - SDG 17.19.2,CP_BIRTH
+NT_CF_MDD,Percentage of children (6-23 months) that met minimum dietary diversity during the previous day - SDG 2.2.4,HEALTH_NUT
+HT_UHC_IDX,UHC Service Coverage Index - SDG 3.8.1,HEALTH_SYS
+HT_UHC_MAT,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health - SDG 3.8.1",HEALTH_SYS
+HT_WHO_GGHED_US,Domestic general government health expenditure per capita in US$,SOCPOL_SPEND
+HT_WHO_GGHED_GDP,Domestic general government health expenditure as % of GDP,SOCPOL_SPEND
+SI_POV_UMIC,Poverty headcount ratio at $6.85 a day (2017 PPP),POV_POV_IND
+HVA_PMTCT_STAT_NUM,Reported number of pregnant women presenting at antenatal clinics who were tested for HIV or already knew their HIV positive status,HEALTH_HIV
+HVA_PMTCT_STAT_CVG,Percentage of pregnant women presenting at antenatal clinics who were tested for HIV or already knew their HIV positive status,HEALTH_HIV
+HVA_PMTCT_MTCT,Mother-to-child HIV transmission rate,HEALTH_HIV
+IM_HPV,Percentage of females who received the last dose of human papillomavirus (HPV) vaccine per national schedule - SDG 3.b.1,HEALTH_IMM
+HT_UHC_NCD,UHC Service Coverage sub-index on noncommunicable diseases - SDG 3.8.1,HEALTH_SYS
+HT_UHC_CAP,UHC Service Coverage sub-index on service capacity and access - SDG 3.8.1,HEALTH_SYS
+HT_UHC_INFECT,UHC Service Coverage sub-index on infectious diseases - SDG 3.8.1,HEALTH_SYS
+IM_DTP1,Percentage of surviving infants who received the 1st dose of DTP-containing vaccine (DTP1),HEALTH_IMM
+SG_LGL_GENEQLFP,"Level of achievement towards legal frameworks that promote, enforce and monitor gender equality - Area 1: overarching legal frameworks and public life - SDG 5.1.1",GENDER_GOV
+SG_LGL_GENEQVAW,"Level of achievement towards legal frameworks that promote, enforce and monitor gender equality - Area 2: violence against women - SDG 5.1.1",GENDER_GOV
+SG_LGL_GENEQEMP,"Level of achievement towards legal frameworks that promote, enforce and monitor gender equality - Area 3: employment and economic benefits - SDG 5.1.1",GENDER_GOV
+SG_LGL_GENEQMAR,"Level of achievement towards legal frameworks that promote, enforce and monitor gender equality - Area 4: marriage and family - SDG 5.1.1",GENDER_GOV
+SL_DOM_TSPD,Percentage of time spent on unpaid domestic chores and care work - SDG 5.4.1,GENDER_WORK
+SH_FPL_INFM,"Percentage of women (15-49 years) who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care - SDG 5.6.1",GENDER_EMPOW
+SH_FPL_INFMSR,Percentage of women (15-49 years) who make their own informed decisions regarding sexual relations - SDG 5.6.1,GENDER_EMPOW
+SH_FPL_INFMCU,Percentage of women (15-49 years) who make their own informed decisions regarding contraceptive use -SDG 5.6.1,GENDER_EMPOW
+SH_FPL_INFMRH,Percentage of women (15-49 years) who make their own informed decisions regarding reproductive health care - SDG 5.6.1,GENDER_EMPOW
+HVA_EPI_INF_RT,Estimated HIV incidence rate among children - SDG 3.3.1,HEALTH_HIV
+EDU_EXP_GDP_L02,Government expenditure on pre-primary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L1,Government expenditure on primary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L2,Government expenditure on lower secondary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L3,Government expenditure on upper secondary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L2T3,Government expenditure on secondary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L4,Government expenditure on post-secondary non-tertiary education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L2T4,Government expenditure on secondary and post-secondary non-tertiary vocational education as a percentage of GDP (%),SOCPOL_SPEND
+EDU_EXP_GDP_L5T8,Government expenditure on tertiary education as a percentage of GDP (%),SOCPOL_SPEND
+EDUNF_TNER_L1,Total net enrolment rate: primary education,EDU_ACCESS
+EDUNF_TNER_L2,Total net enrolment rate: lower secondary education,EDU_ACCESS
+WS_PPL_W-ALB,Percentage of population using at least basic drinking water services - SDG 1.4.1,WASH_WA
+EDU_NER_L02,Net enrolment rate: pre-primary education,EDU_ACCESS
+FD_FUNC_DIFFICULTY,Percentage of children (2-17 years) with functional difficulties,INCL_DISAB
+EC_EXP_ESSRV,"Percentage of total government spending on essential services (education, health and social protection) - SDG 1.a.2",SOCPOL_SPEND
+EC_EXP_HLTH,Percentage of total government spending on health - SDG 1.a.2,SOCPOL_SPEND
+EC_EXP_PROT,Percentage of total government spending on social protection - SDG 1.a.2,SOCPOL_SPEND
+EC_EXP_EDU_IMF,Percentage of total government spending on education (IMF methodology) - SDG 1.a.2,SOCPOL_SPEND
+HVA_PED_EID_CVG,Percentage of infants born to pregnant women living with HIV who received a virological test for HIV within 2 months of birth,HEALTH_HIV
+HVA_PED_EID_NUM,Reported number of infants born to pregnant women living with HIV who received a virological test for HIV within 2 months of birth,HEALTH_HIV
+PT_VC_IHR_PSRCN,Number of victims of intentional homicide - SDG 16.1.1 (SDG database),CP_VIOL
+PT_VC_IHR_PSRC,"Rate of victims of intentional homicide per 100,000 population - SDG 16.1.1 (SDG database)",CP_VIOL
+SE_ACS_SANIT_L1,Percentage of primary schools with access to single-sex basic sanitation - SDG 4.a.1,EDU_SYS
+SE_ACS_SANIT_L2,Percentage of lower secondary schools with access to single-sex basic sanitation - SDG 4.a.1,EDU_SYS
+SE_ACS_SANIT_L3,Percentage of upper secondary schools with access to single-sex basic sanitation - SDG 4.a.1,EDU_SYS
+EDU_LEARN_POVERTY,Learning poverty rate,EDU_QUAL
+SE_ACC_HNDWSH_L1,Percentage of primary schools with access to basic handwashing facilities - SDG 4.a.1,EDU_SYS
+SE_ACC_HNDWSH_L2,Percentage of lower secondary schools with access to basic handwashing facilities - SDG 4.a.1,EDU_SYS
+SE_ACC_HNDWSH_L3,Percentage of upper secondary schools with access to basic handwashing facilities - SDG 4.a.1,EDU_SYS
+SE_ACC_H2O_L1,Percentage of primary schools with access to basic drinking water - SDG 4.a.1,EDU_SYS
+SE_ACC_H2O_L2,Percentage of lower secondary schools with access to basic drinking water - SDG 4.a.1,EDU_SYS
+SE_ACC_H2O_L3,Percentage of upper secondary schools with access to basic drinking water - SDG 4.a.1,EDU_SYS
+EDU_SDG_STU_L1_G3_MAT,Percentage of students in grade 3 reaching minimum proficiency in math - SDG 4.1.1,EDU_QUAL
+EDU_SDG_STU_L1_G3_REA,Percentage of students in grade 3 reaching minimum proficiency in reading - SDG 4.1.1,EDU_QUAL
+CME_MRY15T19,Mortality rate (15-19 years),HEALTH_ADO
+EC_SG_XPD_PR,Percentage of government spending which benefits the poorest 20 percent - SDG 1.b.1,SOCPOL_SPEND
+EC_SG_XPD_PR_SOC,Percentage of government spending on social transfers which benefits the poorest 20 percent - SDG 1.b.1,SOCPOL_SPEND
+EC_SG_XPD_PR_HLTH,Percentage of government spending on health which benefits the poorest 20 percent - SDG 1.b.1,SOCPOL_SPEND
+EC_SG_XPD_PR_EDUC,Percentage of government spending on education which benefits the poorest 20 percent - SDG 1.b.1,SOCPOL_SPEND
+HVA_EPI_DTH_RT,"Estimated rate of annual AIDS-related deaths among children and adolescents (0-14 years and 15-19 years) per 100,000 population",HEALTH_HIV
+HVA_EPI_LHIV,Estimated number of children and adolescents (0-19 years) living with HIV,HEALTH_HIV
+HVA_EPI_INF_ANN,Estimated number of new HIV infections among children and adolescents (0-19 years),HEALTH_HIV
+HVA_EPI_DTH_ANN,Estimated number of annual AIDS-related deaths among children and adolescents (0-19 years),HEALTH_HIV
+ECD_CHLD_36-59M_LN-P-SE-L,"Percentage of children (36-59 months) developmentally on track in at least 3 of the 4 following domains: literacy-numeracy, physical development, social-emotional development, and learning - SDG 4.2.1",ECD_DEV
+ECD_CHLD_24-59M_H-L-PS,"Percentage of children (24-59 months) developmentally on track in health, learning and psychosocial well-being - SDG 4.2.1",ECD_DEV
+ED_FLS_READ,Percentage of students in grade 2 or 3 reaching minimum proficiency in reading (MICS FLS),EDU_QUAL
+ED_FLS_NUM,Percentage of students in grade 2 or 3 reaching minimum proficiency in math (MICS FLS),EDU_QUAL
+WS_PPL_S-ALB,Percentage of population using at least basic sanitation services - SDG 1.4.1,WASH_S
+PV_CHLD_INCM-PL,Percentage of children living in households with income below the national poverty line,POV_POV_IND
+MNCH_SAB_15-19,Percentage of births attended by skilled health personnel (mother's age 15-19 years) - SDG 3.1.2,HEALTH_ADO
+MNCH_ANC4_15-19,Antenatal care 4+ visits - percentage of women (15-19 years) who received antenatal care at least four times during their last pregnancy,HEALTH_ADO
+MNCH_CSEC_15-19,C-section rate - percentage of deliveries by caesarean section (mother's age 15-19 years),HEALTH_ADO
+MNCH_INSTDEL_15-19,Institutional deliveries - percentage of deliveries in a health facility (mother's age 15-19 years),HEALTH_ADO
+MNCH_DEMAND_FP_15-19,Percentage of women of reproductive age (15-19 years) who have their need for family planning satisfied with modern methods - SDG 3.7.1,HEALTH_ADO
+MNCH_DEMAND_FP_15-49,Percentage of women of reproductive age (15-49 years) who have their need for family planning satisfied with modern methods - SDG 3.7.1,HEALTH_MAT
+NT_ANT_WHZ_PO2,Overweight prevalence (weight-for-height >+2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (country data estimates) - SDG 2.2.2,HEALTH_NUT
+NT_ANT_HAZ_NE2,Stunting prevalence (height-for-age <-2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (country data estimates) - SDG 2.2.1,HEALTH_NUT
+NT_ANT_WHZ_NE2,Wasting prevalence (weight-for-height <-2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (country data estimates) - SDG 2.2.2,HEALTH_NUT
+NT_ANT_WAZ_NE2,Underweight prevalence (weight-for-age <-2 standard deviations from the median of the WHO Child Growth Standards) among children under 5 years of age (country data estimates),HEALTH_NUT
+DM_POP_TOT,Total population (in thousands),POP_DEMO
+DM_POP_U18,Child population (in thousands),POP_DEMO
+DM_POP_U5,Child population under age 5 (in thousands),POP_DEMO
+DM_POP_CHILD_PROP,Percentage of children as a proportion of total population,POP_DEMO
+ED_ROFST_L1,"Out-of-school rate for children of primary school age (UNICEF, household surveys)",EDU_ACCESS
+ED_ROFST_L2,"Out-of-school rate for adolescents of lower secondary school age (UNICEF, household surveys)",EDU_ACCESS
+ED_ROFST_L3,"Out-of-school rate for youth of upper secondary school age (UNICEF, household surveys)",EDU_ACCESS
+EDUNF_TNER_L3,Total net enrolment rate: upper secondary education,EDU_ACCESS
+PT_CHLD_DN,"Rate of children (5-17 years) in detention (per 100,000 population)",CP_JUSTICE
+PT_VC_INTINJ_N,Number of deaths caused by intentional injuries,CP_VIOL
+PT_VC_INTINJ_R,"Crude death rate caused by intentional injuries (per 100,000 population)",CP_VIOL
+EDUNF_SDG_OAEPG_L1,Percentage of children enrolled in primary education who are at least 2 years over-age for their current grade (administrative data) - SDG 4.1.5,EDU_ACCESS
+EDUNF_SDG_OAEPG_L2,Percentage of children enrolled in lower secondary general education who are at least 2 years over-age for their current grade (administrative data) - SDG 4.1.5,EDU_ACCESS
+EDUNF_SDG_OAEPG_HH_L1,Percentage of children enrolled in primary education who are at least 2 years over-age for their current grade (household survey data) - SDG 4.1.5,EDU_ACCESS
+EDUNF_SDG_OAEPG_HH_L2,Percentage of children enrolled in lower secondary general education who are at least 2 years over-age for their current grade (household survey data) - SDG 4.1.5,EDU_ACCESS
+EDUNF_SDG_N_ATTACKS,"Number of attacks on students, personnel and institutions - SDG 4.a.3",EDU_SYS
+PT_VC_INT_HOM_N,Number of victims of intentional homicide - SDG 16.1.1 (UNODC database),CP_VIOL
+PT_VC_INT_HOM_R,"Rate of victims of intentional homicide per 100,000 population - SDG 16.1.1 (UNODC database)",CP_VIOL
+EDU_ROFST_L1_WIDE,Out-of-school rate for children of primary school age (WIDE),EDU_ACCESS
+EDU_OFST_L1_WIDE,Number of out-of-school children of primary school age (WIDE),EDU_ACCESS
+EDU_ROFST_L2_WIDE,Out-of-school rate for adolescents of lower secondary school age (WIDE),EDU_ACCESS
+EDU_OFST_L2_WIDE,Number of out-of-school adolescents of lower secondary school age (WIDE),EDU_ACCESS
+EDU_ROFST_L3_WIDE,Out-of-school rate for youth of upper secondary school age (WIDE),EDU_ACCESS
+EDU_OFST_L3_WIDE,Number of out-of-school youth of upper secondary school age (WIDE),EDU_ACCESS
+EDU_RNSCHOOL_L1_WIDE,Percentage of children (3-6 years) above primary school entrance age who have never been to school,EDU_ACCESS
+EDU_NSCHOOL_L1_WIDE,Number of children (3-6 years) above primary school entrance age who have never been to school,EDU_ACCESS

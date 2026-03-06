@@ -1,0 +1,45 @@
+"idw_agency_id","idw_codelist_id","lac_code_id","lac_code_name","parent_id"
+"CAP2030","CAP2030_SDG_REGIONS","UNSDG_LAC","UN SDG – Latin America and the Caribbean",
+"CAP2030","CAP2030_UNICEF_REGIONS","LAC","Latin America and the Caribbean",
+"CAP2030","CAP2030_WHO_REGIONS","AMR","WHO – Americas",
+"CAP2030","CL_CD2030_AREAS","UNICEF_LAC","Latin America and the Caribbean","UNICEFREG"
+"CAP2030","CL_CD2030_AREAS","UNICEF_NA","Northern America","UNICEFREG"
+"CAP2030","CL_CD2030_AREAS","UNSD_LAC","UN Statistical Division – Latin America and the Caribbean","UNICEFREG"
+"UNESCO","CL_REF_AREA","UIS_ECLAC_LA","UNESCO UIS – ECLAC: Latin America (UNSDCode:98302)",
+"UNESCO","CL_REF_AREA","UIS_ESCAP_LAC","UNESCO UIS – ESCAP: Latin America (LAC) (UNSDCode:98424)",
+"UNESCO","CL_REF_AREA","UIS_LAC","UNESCO UIS – UIS: Latin America and the Caribbean",
+"UNESCO","CL_REF_AREA","UIS_MDG_LA","UNESCO UIS – MDG: Latin America",
+"UNESCO","CL_REF_AREA","UIS_MDG_LACARIB","UNESCO UIS – MDG: Latin America and the Caribbean",
+"UNESCO","CL_REF_AREA","WB_LAC_IBRD","UNESCO UIS – WB: Latin America and the Caribbean (IBRD only)",
+"UNESCO","CL_REF_AREA","WB_LAC_IBRD_IDA","UNESCO UIS – WB: Latin America and the Caribbean (IDA & IBRD)",
+"UNESCO","CL_REF_AREA","WB_LAC_IDA","UNESCO UIS – WB: Latin America and the Caribbean (IDA only)",
+"UNESCO","CL_REF_AREA","WB_LAC_X_HIC","UNESCO UIS – WB: Latin America and the Caribbean (excluding high income)",
+"UNESCO","CL_REF_AREA","UIS_CCA","UNESCO UIS – UIS: Caribbean and Central America",
+"UNESCO","CL_REF_AREA","UIS_MDG_CARIB","UNESCO UIS – MDG: Caribbean",
+"UNESCO","CL_REF_AREA","UIS_NACCA","UNESCO UIS – UIS: North America, the Caribbean and Central America",
+"UNESCO","CL_REF_AREA","WB_CAR_SMALL","UNESCO UIS – WB: Caribbean small states",
+"UNESCO","CL_REF_AREA","UIS_ECLAC_ALL","UNESCO UIS – ECLAC: All countries (UNSDCode:98300)",
+"UNESCO","CL_REF_AREA","UIS_ECLAC_C","UNESCO UIS – ECLAC: Carribean (UNSDCode:98301)",
+"UNESCO","CL_REF_AREA","UIS_ECLAC_LA","UNESCO UIS – ECLAC: Latin America (UNSDCode:98302)",
+"UNICEF","CL_COUNTRY","UNDEV_005","UNDEV – South America","UNDEV_GLOBAL"
+"UNICEF","CL_COUNTRY","UNDEV_013","UNDEV – Central America","UNDEV_GLOBAL"
+"UNICEF","CL_COUNTRY","UNDEV_021","UNDEV – Northern America","UNDEV_GLOBAL"
+"UNICEF","CL_COUNTRY","UNDEV_029","UNDEV – Caribbean","UNDEV_GLOBAL"
+"UNICEF","CL_COUNTRY","UNDEV_419","UNDEV – Latin America and the Caribbean","UNDEV_GLOBAL"
+"UNICEF","CL_COUNTRY","UNFPA_LAC","UNFPA – Latin America and the Caribbean","UNFPA_REGIONS"
+"UNICEF","CL_COUNTRY","UNICEF_NA","North America","UNICEF_REP_REG_GLOBAL"
+"UNICEF","CL_COUNTRY","UNICEF_LACR_OPS","LACR (operational region)","UNICEF_OPS_REG_GLOBAL"
+"UNICEF","CL_COUNTRY","SDGRC_ECLAC_ALL","SDGRC – ECLAC","SDGRC"
+"UNICEF","CL_COUNTRY","SDGRC_ECLAC_LA","SDGRC – ECLAC Latin America","SDGRC"
+"UNICEF","CL_COUNTRY","SDGRC_ECLAC_CARIBBEAN","SDGRC – ECLAC Caribbean","SDGRC"
+"UNICEF","CL_COUNTRY","SDGRC_ESCAP_LATIN_AMERICA","SDGRC – ESCAP Latin America (LAC)","SDGRC"
+"UNICEF","CL_COUNTRY","SDGRC_ESCAP_NORTH_AMERICA","SDGRC – ESCAP North America (NAM)","SDGRC"
+"IAEG-SDGs –","CL_AREA",19,"IAEG-SDGs – Americas",1
+"IAEG-SDGs –","CL_AREA",21,"IAEG-SDGs – Northern America",19
+"IAEG-SDGs","CL_AREA",419,"IAEG-SDGs – Latin America and the Caribbean",19
+"IAEG-SDGs","CL_AREA",5,"IAEG-SDGs – South America",419
+"IAEG-SDGs","CL_AREA",13,"IAEG-SDGs – Central America",419
+"IAEG-SDGs","CL_AREA",420,"IAEG-SDGs – Latin America",
+"IAEG-SDGs","CL_AREA",99037,"IAEG-SDGs – Residual/unallocated ODA: Latin America and the Caribbean",922
+"IAEG-SDGs","CL_AREA",29,"IAEG-SDGs – Caribbean",419
+"IAEG-SDGs","CL_AREA",906,"IAEG-SDGs – Northern America (ILO)",922

@@ -1,0 +1,128 @@
+code,name,description,parent_id
+CENTRAL_AMERICA,Central America,,
+SOUTH_AMERICA,South America,,
+ECA_MCO,Eastern Caribbean Area Multi-Country Office,The Eastern Caribbean Area (ECA) Multi-Country Office (MCO) covers the countries and territories in this list. See https://www.unicef.org/easterncaribbean/where-we-work,
+CARIBBEAN,Caribbean (excl. Eastern Caribbean Area MCO),Does not include countries covered by Eastern Caribbean Area (ECA) Multi-Country Office (MCO).,
+ARG,Argentina,,SOUTH_AMERICA
+BOL,Bolivia (Plurinational State of),,SOUTH_AMERICA
+BLZ,Belize,,CARIBBEAN
+BRA,Brazil,,SOUTH_AMERICA
+COL,Colombia,,SOUTH_AMERICA
+CRI,Costa Rica,,CENTRAL_AMERICA
+CUB,Cuba,,CARIBBEAN
+DMA,Dominica,,ECA_MCO
+DOM,Dominican Republic,,CARIBBEAN
+ECU,Ecuador,,SOUTH_AMERICA
+GRD,Grenada,,ECA_MCO
+GTM,Guatemala,,CENTRAL_AMERICA
+GUY,Guyana,,CARIBBEAN
+HND,Honduras,,CENTRAL_AMERICA
+HTI,Haiti,,CARIBBEAN
+JAM,Jamaica,,CARIBBEAN
+MEX,Mexico,,CENTRAL_AMERICA
+NIC,Nicaragua,,CENTRAL_AMERICA
+PER,Peru,,SOUTH_AMERICA
+PRY,Paraguay,,SOUTH_AMERICA
+LCA,Saint Lucia,,ECA_MCO
+SLV,El Salvador,,CENTRAL_AMERICA
+SUR,Suriname,,CARIBBEAN
+VCT,Saint Vincent and the Grenadines,,ECA_MCO
+VEN,Venezuela (Bolivarian Republic of),,SOUTH_AMERICA
+PAN,Panama,,CENTRAL_AMERICA
+AIA,Anguilla,,ECA_MCO
+ATG,Antigua and Barbuda,,ECA_MCO
+BRB,Barbados,,ECA_MCO
+CHL,Chile,,SOUTH_AMERICA
+KNA,Saint Kitts and Nevis,,ECA_MCO
+MSR,Montserrat,,ECA_MCO
+TCA,Turks and Caicos Islands,,ECA_MCO
+TTO,Trinidad and Tobago,,ECA_MCO
+URY,Uruguay,,SOUTH_AMERICA
+VGB,British Virgin Islands,,ECA_MCO
+ABW,Aruba,,CARIBBEAN
+CYM,Cayman islands,,CARIBBEAN
+CUW,Curacao,,CARIBBEAN
+GLP,Guadeloupe,,CARIBBEAN
+MTQ,Martinique,,CARIBBEAN
+PRI,Puerto Rico,,CARIBBEAN
+VIR,United States Virgin Islands,,CARIBBEAN
+GUF,French Guiana,,CARIBBEAN
+FLK,Falkland Islands (Malvinas),,SOUTH_AMERICA
+LAC,Latin America and the Caribbean,,
+AMR,WHO - Americas,,
+UNSD_LAC,UN Statistical Division - Latin America and the Caribbean,,
+UIS_ECLAC_LA,UNESCO UIS - ECLAC: Latin America (UNSDCode:98302),,
+UIS_ESCAP_LAC,UNESCO UIS - ESCAP: Latin America (LAC) (UNSDCode:98424),,
+UIS_LAC,UNESCO UIS - UIS: Latin America and the Caribbean,,
+UIS_MDG_LA,UNESCO UIS - MDG: Latin America,,
+UIS_MDG_LACARIB,UNESCO UIS - MDG: Latin America and the Caribbean,,
+WB_LAC_IBRD,UNESCO UIS - WB: Latin America and the Caribbean (IBRD only),,
+WB_LAC_IBRD_IDA,UNESCO UIS - WB: Latin America and the Caribbean (IDA & IBRD),,
+WB_LAC_IDA,UNESCO UIS - WB: Latin America and the Caribbean (IDA only),,
+WB_LAC_X_HIC,UNESCO UIS - WB: Latin America and the Caribbean (excluding high income),,
+UIS_CCA,UNESCO UIS - UIS: Caribbean and Central America,,
+UIS_MDG_CARIB,UNESCO UIS - MDG: Caribbean,,
+UIS_NACCA,"UNESCO UIS - UIS: North America, the Caribbean and Central America",,
+WB_CAR_SMALL,UNESCO UIS - WB: Caribbean small states,,
+UIS_ECLAC_ALL,UNESCO UIS - ECLAC: All countries (UNSDCode:98300),,
+UIS_ECLAC_C,UNESCO UIS - ECLAC: Carribean (UNSDCode:98301),,
+UNICEF_LACR_OPS,LACR (operational region),,
+SDGRC_ECLAC_ALL,SDGRC - ECLAC,,
+SDGRC_ECLAC_LA,SDGRC - ECLAC Latin America,,
+SDGRC_ECLAC_CARIBBEAN,SDGRC - ECLAC Caribbean,,
+SDGRC_ESCAP_LATIN_AMERICA,SDGRC - ESCAP Latin America (LAC),,
+SDGRC_ESCAP_NORTH_AMERICA,SDGRC - ESCAP North America (NAM),,
+19,UN - Americas,,
+21,UN - Northern America,,19
+419,UN - Latin America and the Caribbean,,19
+5,UN - South America,,419
+13,UN - Central America,,419
+420,UN - Latin America,,
+99037,UN - Residual/unallocated ODA: Latin America and the Caribbean,,
+29,UN - Caribbean,,419
+906,UN - Northern America (ILO),,
+UNICEF_LAC,Latin America and the Caribbean,,
+UNICEF_NA,North America,,
+UNICEF_LACRO,Latin America and the Caribbean,,
+UNSDG_LAC,SDG - Latin America and the Caribbean,,
+UNSDG_CARIBBEAN,SDG - Caribbean,,UNSDG_LAC
+UNSDG_CENTRALAMR,SDG - Central America,,UNSDG_LAC
+UNSDG_NORTHERNAMR,SDG - Northern America,,
+UNSDG_SOUTHAMR,SDG - South America,,UNSDG_LAC
+UNSDG_AMERICAS,SDG - Americas,,
+UNDEV_419,UNDEV - Latin America and the Caribbean,,
+UNDEV_005,UNDEV - South America,,UNDEV_419
+UNDEV_013,UNDEV - Central America,,UNDEV_419
+UNDEV_029,UNDEV - Caribbean,,UNDEV_419
+UNDEV_021,UNDEV - Northern America,,
+WB_LAC,WB - Latin America and the Caribbean,,
+WB_NAR,WB - North America,,
+WHO_AMRO,WHO - Americas,,
+UNFPA_LAC,UNFPA - Latin America and the Caribbean,,
+GBD_IHME_CAR,GBD - Caribbean,,
+GBD_IHME_LATAMAND,"GBD - Latin America, Andean",,
+GBD_IHME_LATAMCEN,"GBD - Latin America, Central",,
+GBD_IHME_LATAMSOU,"GBD - Latin America, Southern",,
+GBD_IHME_LATAMTRO,"GBD - Latin America, Tropical",,
+GBD_IHME_NORAMEHI,"GBD - North America, High-income",,
+MDG_LAC,WHO MGHE - Latin America and the Caribbean,,
+REG6_AMR,WHO MGHE - Region of the Americas,,
+REG7_AMR,WHO MGHE - Region of the Americas (LMIC),,
+SDG_LAC,WHO MGHE - Latin America & the Caribbean,,
+RC_ECLAL,RC_ECLAL,,
+GBD_REG14_AMRA,"WHO GBD - Americas region, stratum A (AMR A)",,
+GBD_REG14_AMRB,"WHO GBD - Americas region, stratum B (AMR B)",,
+GBD_REG14_AMRD,"WHO GBD - Americas region, stratum D (AMR D)",,
+OECD_HII_AMR,"WHO - Americas, high-income OECD",,
+OECD_NON_AMR,"WHO - Americas, non-OECD",,
+WHO_LMI_AMR,WHO - Low-and-middle-income countries of the Americas,,
+AMRA,"WHO - Americas region, stratum A (AMR A)",,
+AMRB,"WHO - Americas region, stratum B (AMR B)",,
+AMRD,"WHO - Americas region, stratum D (AMR D)",,
+UNICEFREGIONLAC,Latin America and Caribbean,,
+UNICEFREGIONNA,North America,,
+UN_Latin_America_Caribbean,UN - Latin America and Caribbean,,
+UN_Northern_America,UN - Northern America,,
+WBDCP_LAC,WHO MGHE - Latin America and Caribbean,,
+HI_AMR,WHO - Americas - High income countries,,
+LMI_AMR,WHO - Americas - LMI countries,,

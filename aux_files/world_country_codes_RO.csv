@@ -1,0 +1,249 @@
+Country Name;M49 Code;ISO 3-Code;ISO 2-Code;Region Name;Region Code
+Afghanistan;4;AFG;AF;South Asia;ROSA
+Åland Islands;248;ALA;;;
+Albania;8;ALB;AL;Europe and Central Asia;ECARO
+Algeria;12;DZA;DZ;Middle East and North Africa;MENARO
+American Samoa;16;ASM;AS;;
+Andorra;20;AND;AD;;
+Angola;24;AGO;AO;Eastern and Southern Africa;ESARO
+Anguilla;660;AIA;AI;Latin America and the Caribbean;LACRO
+Antarctica;10;ATA;;;
+Antigua and Barbuda;28;ATG;AG;Latin America and the Caribbean;LACRO
+Argentina;32;ARG;AR;Latin America and the Caribbean;LACRO
+Armenia;51;ARM;AM;Europe and Central Asia;ECARO
+Aruba;533;ABW;AW;;
+Australia;36;AUS;AU;;
+Austria;40;AUT;AT;;
+Azerbaijan;31;AZE;AZ;Europe and Central Asia;ECARO
+Bahamas;44;BHS;BS;;
+Bahrain;48;BHR;BH;Middle East and North Africa;MENARO
+Bangladesh;50;BGD;BD;South Asia;ROSA
+Barbados;52;BRB;BB;Latin America and the Caribbean;LACRO
+Belarus;112;BLR;BY;Europe and Central Asia;ECARO
+Belgium;56;BEL;BE;;
+Belize;84;BLZ;BZ;Latin America and the Caribbean;LACRO
+Benin;204;BEN;BJ;West and Central Africa;WCARO
+Bermuda;60;BMU;BM;;
+Bhutan;64;BTN;BT;South Asia;ROSA
+Bolivia (Plurinational State of);68;BOL;BO;Latin America and the Caribbean;LACRO
+Bonaire, Sint Eustatius and Saba;535;BES;;;
+Bosnia and Herzegovina;70;BIH;BA;Europe and Central Asia;ECARO
+Botswana;72;BWA;BW;Eastern and Southern Africa;ESARO
+Bouvet Island;74;BVT;;;
+Brazil;76;BRA;BR;Latin America and the Caribbean;LACRO
+British Indian Ocean Territory;86;IOT;;;
+British Virgin Islands;92;VGB;VG;Latin America and the Caribbean;LACRO
+Brunei Darussalam;96;BRN;BN;;
+Bulgaria;100;BGR;BG;Europe and Central Asia;ECARO
+Burkina Faso;854;BFA;BF;West and Central Africa;WCARO
+Burundi;108;BDI;BI;Eastern and Southern Africa;ESARO
+Cabo Verde;132;CPV;CV;West and Central Africa;WCARO
+Cambodia;116;KHM;KH;East Asia and Pacific;EAPRO
+Cameroon;120;CMR;CM;West and Central Africa;WCARO
+Canada;124;CAN;CA;;
+Cayman Islands;136;CYM;KY;;
+Central African Republic;140;CAF;CF;West and Central Africa;WCARO
+Chad;148;TCD;TD;West and Central Africa;WCARO
+Chile;152;CHL;CL;Latin America and the Caribbean;LACRO
+China;156;CHN;CN;East Asia and Pacific;EAPRO
+China, Hong Kong Special Administrative Region;344;HKG;HK;;
+China, Macao Special Administrative Region;446;MAC;MO;;
+Christmas Island;162;CXR;;;
+Cocos (Keeling) Islands;166;CCK;;;
+Colombia;170;COL;CO;Latin America and the Caribbean;LACRO
+Comoros;174;COM;KM;Eastern and Southern Africa;ESARO
+Congo;178;COG;CG;West and Central Africa;WCARO
+Cook Islands;184;COK;CK;East Asia and Pacific;EAPRO
+Costa Rica;188;CRI;CR;Latin America and the Caribbean;LACRO
+Côte d’Ivoire;384;CIV;CI;West and Central Africa;WCARO
+Croatia;191;HRV;HR;Europe and Central Asia;ECARO
+Cuba;192;CUB;CU;Latin America and the Caribbean;LACRO
+Curaçao;531;CUW;;;
+Cyprus;196;CYP;CY;;
+Czechia;203;CZE;CZ;;
+Democratic People's Republic of Korea;408;PRK;KP;East Asia and Pacific;EAPRO
+Democratic Republic of the Congo;180;COD;CD;West and Central Africa;WCARO
+Denmark;208;DNK;DK;;
+Djibouti;262;DJI;DJ;Middle East and North Africa;MENARO
+Dominica;212;DMA;DM;Latin America and the Caribbean;LACRO
+Dominican Republic;214;DOM;DO;Latin America and the Caribbean;LACRO
+Ecuador;218;ECU;EC;Latin America and the Caribbean;LACRO
+Egypt;818;EGY;EG;Middle East and North Africa;MENARO
+El Salvador;222;SLV;SV;Latin America and the Caribbean;LACRO
+Equatorial Guinea;226;GNQ;GQ;West and Central Africa;WCARO
+Eritrea;232;ERI;ER;Eastern and Southern Africa;ESARO
+Estonia;233;EST;EE;;
+Eswatini;748;SWZ;SZ;Eastern and Southern Africa;ESARO
+Ethiopia;231;ETH;ET;Eastern and Southern Africa;ESARO
+Falkland Islands (Malvinas);238;FLK;FK;;
+Faroe Islands;234;FRO;FO;;
+Fiji;242;FJI;FJ;East Asia and Pacific;EAPRO
+Finland;246;FIN;FI;;
+France;250;FRA;FR;;
+French Guiana;254;GUF;GF;;
+French Polynesia;258;PYF;PF;;
+French Southern Territories;260;ATF;;;
+Gabon;266;GAB;GA;West and Central Africa;WCARO
+Gambia;270;GMB;GM;West and Central Africa;WCARO
+Georgia;268;GEO;GE;Europe and Central Asia;ECARO
+Germany;276;DEU;DE;;
+Ghana;288;GHA;GH;West and Central Africa;WCARO
+Gibraltar;292;GIB;GI;;
+Greece;300;GRC;GR;Europe and Central Asia;ECARO
+Greenland;304;GRL;GL;;
+Grenada;308;GRD;GD;Latin America and the Caribbean;LACRO
+Guadeloupe;312;GLP;GP;;
+Guam;316;GUM;GU;;
+Guatemala;320;GTM;GT;Latin America and the Caribbean;LACRO
+Guernsey;831;GGY;GG;;
+Guinea;324;GIN;GN;West and Central Africa;WCARO
+Guinea-Bissau;624;GNB;GW;West and Central Africa;WCARO
+Guyana;328;GUY;GY;Latin America and the Caribbean;LACRO
+Haiti;332;HTI;HT;Latin America and the Caribbean;LACRO
+Heard Island and McDonald Islands;334;HMD;;;
+Holy See;336;VAT;;;
+Honduras;340;HND;HN;Latin America and the Caribbean;LACRO
+Hungary;348;HUN;HU;;
+Iceland;352;ISL;IS;;
+India;356;IND;IN;South Asia;ROSA
+Indonesia;360;IDN;ID;East Asia and Pacific;EAPRO
+Iran (Islamic Republic of);364;IRN;IR;Middle East and North Africa;MENARO
+Iraq;368;IRQ;IQ;Middle East and North Africa;MENARO
+Ireland;372;IRL;IE;;
+Isle of Man;833;IMN;IM;;
+Israel;376;ISR;IL;;
+Italy;380;ITA;IT;;
+Jamaica;388;JAM;JM;Latin America and the Caribbean;LACRO
+Japan;392;JPN;JP;;
+Jersey;832;JEY;JE;;
+Jordan;400;JOR;JO;Middle East and North Africa;MENARO
+Kazakhstan;398;KAZ;KZ;Europe and Central Asia;ECARO
+Kenya;404;KEN;KE;Eastern and Southern Africa;ESARO
+Kiribati;296;KIR;KI;East Asia and Pacific;EAPRO
+Kuwait;414;KWT;KW;Middle East and North Africa;MENARO
+Kyrgyzstan;417;KGZ;KG;Europe and Central Asia;ECARO
+Lao People's Democratic Republic;418;LAO;LA;East Asia and Pacific;EAPRO
+Latvia;428;LVA;LV;;
+Lebanon;422;LBN;LB;Middle East and North Africa;MENARO
+Lesotho;426;LSO;LS;Eastern and Southern Africa;ESARO
+Liberia;430;LBR;LR;West and Central Africa;WCARO
+Libya;434;LBY;LY;Middle East and North Africa;MENARO
+Liechtenstein;438;LIE;LI;;
+Lithuania;440;LTU;LT;;
+Luxembourg;442;LUX;LU;;
+Madagascar;450;MDG;MG;Eastern and Southern Africa;ESARO
+Malawi;454;MWI;MW;Eastern and Southern Africa;ESARO
+Malaysia;458;MYS;MY;East Asia and Pacific;EAPRO
+Maldives;462;MDV;MV;South Asia;ROSA
+Mali;466;MLI;ML;West and Central Africa;WCARO
+Malta;470;MLT;MT;;
+Marshall Islands;584;MHL;MH;East Asia and Pacific;EAPRO
+Martinique;474;MTQ;MQ;;
+Mauritania;478;MRT;MR;West and Central Africa;WCARO
+Mauritius;480;MUS;MU;;
+Mayotte;175;MYT;;;
+Mexico;484;MEX;MX;Latin America and the Caribbean;LACRO
+Micronesia (Federated States of);583;FSM;;East Asia and Pacific;EAPRO
+Monaco;492;MCO;MC;;
+Mongolia;496;MNG;MN;East Asia and Pacific;EAPRO
+Montenegro;499;MNE;ME;Europe and Central Asia;ECARO
+Montserrat;500;MSR;MS;Latin America and the Caribbean;LACRO
+Morocco;504;MAR;MA;Middle East and North Africa;MENARO
+Mozambique;508;MOZ;MZ;Eastern and Southern Africa;ESARO
+Myanmar;104;MMR;MM;East Asia and Pacific;EAPRO
+Namibia;516;NAM;NA;Eastern and Southern Africa;ESARO
+Nauru;520;NRU;NR;East Asia and Pacific;EAPRO
+Nepal;524;NPL;NP;South Asia;ROSA
+Netherlands (Kingdom of the);528;NLD;NL;;
+New Caledonia;540;NCL;NC;;
+New Zealand;554;NZL;NZ;;
+Nicaragua;558;NIC;NI;Latin America and the Caribbean;LACRO
+Niger;562;NER;NE;West and Central Africa;WCARO
+Nigeria;566;NGA;NG;West and Central Africa;WCARO
+Niue;570;NIU;NU;East Asia and Pacific;EAPRO
+Norfolk Island;574;NFK;NF;;
+North Macedonia;807;MKD;MK;Europe and Central Asia;ECARO
+Northern Mariana Islands;580;MNP;MP;;
+Norway;578;NOR;NO;;
+Oman;512;OMN;OM;Middle East and North Africa;MENARO
+Pakistan;586;PAK;PK;South Asia;ROSA
+Palau;585;PLW;PW;East Asia and Pacific;EAPRO
+Panama;591;PAN;PA;Latin America and the Caribbean;LACRO
+Papua New Guinea;598;PNG;PG;East Asia and Pacific;EAPRO
+Paraguay;600;PRY;PY;Latin America and the Caribbean;LACRO
+Peru;604;PER;PE;Latin America and the Caribbean;LACRO
+Philippines;608;PHL;PH;East Asia and Pacific;EAPRO
+Pitcairn;612;PCN;;;
+Poland;616;POL;PL;;
+Portugal;620;PRT;PT;;
+Puerto Rico;630;PRI;PR;;
+Qatar;634;QAT;QA;Middle East and North Africa;MENARO
+Republic of Korea;410;KOR;KR;;
+Republic of Moldova;498;MDA;MD;Europe and Central Asia;ECARO
+Réunion;638;REU;RE;;
+Romania;642;ROU;RO;Europe and Central Asia;ECARO
+Russian Federation;643;RUS;RU;;
+Rwanda;646;RWA;RW;Eastern and Southern Africa;ESARO
+Saint Barthélemy;652;BLM;;;
+Saint Helena;654;SHN;SH;;
+Saint Kitts and Nevis;659;KNA;KN;Latin America and the Caribbean;LACRO
+Saint Lucia;662;LCA;LC;Latin America and the Caribbean;LACRO
+Saint Martin (French Part);663;MAF;;;
+Saint Pierre and Miquelon;666;SPM;PM;;
+Saint Vincent and the Grenadines;670;VCT;VC;Latin America and the Caribbean;LACRO
+Samoa;882;WSM;WS;East Asia and Pacific;EAPRO
+San Marino;674;SMR;SM;;
+Sao Tome and Principe;678;STP;ST;West and Central Africa;WCARO
+Saudi Arabia;682;SAU;SA;Middle East and North Africa;MENARO
+Senegal;686;SEN;SN;West and Central Africa;WCARO
+Serbia;688;SRB;RS;Europe and Central Asia;ECARO
+Seychelles;690;SYC;SC;;
+Sierra Leone;694;SLE;SL;West and Central Africa;WCARO
+Singapore;702;SGP;SG;;
+Sint Maarten (Dutch part);534;SXM;;;
+Slovakia;703;SVK;SK;;
+Slovenia;705;SVN;SI;;
+Solomon Islands;90;SLB;SB;East Asia and Pacific;EAPRO
+Somalia;706;SOM;SO;Eastern and Southern Africa;ESARO
+South Africa;710;ZAF;ZA;Eastern and Southern Africa;ESARO
+South Georgia and the South Sandwich Islands;239;SGS;;;
+South Sudan;728;SSD;SS;Eastern and Southern Africa;ESARO
+Spain;724;ESP;ES;;
+Sri Lanka;144;LKA;LK;South Asia;ROSA
+State of Palestine;275;PSE;PS;Middle East and North Africa;MENARO
+Sudan;729;SDN;SD;Middle East and North Africa;MENARO
+Suriname;740;SUR;SR;Latin America and the Caribbean;LACRO
+Svalbard and Jan Mayen Islands;744;SJM;;;
+Sweden;752;SWE;SE;;
+Switzerland;756;CHE;CH;;
+Syrian Arab Republic;760;SYR;SY;Middle East and North Africa;MENARO
+Tajikistan;762;TJK;TJ;Europe and Central Asia;ECARO
+Thailand;764;THA;TH;East Asia and Pacific;EAPRO
+Timor-Leste;626;TLS;TL;East Asia and Pacific;EAPRO
+Togo;768;TGO;TG;West and Central Africa;WCARO
+Tokelau;772;TKL;TK;East Asia and Pacific;EAPRO
+Tonga;776;TON;TO;East Asia and Pacific;EAPRO
+Trinidad and Tobago;780;TTO;TT;Latin America and the Caribbean;LACRO
+Tunisia;788;TUN;TN;Middle East and North Africa;MENARO
+Türkiye;792;TUR;TR;Europe and Central Asia;ECARO
+Turkmenistan;795;TKM;TM;Europe and Central Asia;ECARO
+Turks and Caicos Islands;796;TCA;TC;Latin America and the Caribbean;LACRO
+Tuvalu;798;TUV;TV;East Asia and Pacific;EAPRO
+Uganda;800;UGA;UG;Eastern and Southern Africa;ESARO
+Ukraine;804;UKR;UA;Europe and Central Asia;ECARO
+United Arab Emirates;784;ARE;AE;Middle East and North Africa;MENARO
+United Kingdom of Great Britain and Northern Ireland;826;GBR;GB;;
+United Republic of Tanzania;834;TZA;TZ;Eastern and Southern Africa;ESARO
+United States Minor Outlying Islands;581;UMI;;;
+United States of America;840;USA;US;;
+United States Virgin Islands;850;VIR;VI;;
+Uruguay;858;URY;UY;Latin America and the Caribbean;LACRO
+Uzbekistan;860;UZB;UZ;Europe and Central Asia;ECARO
+Vanuatu;548;VUT;VU;East Asia and Pacific;EAPRO
+Venezuela (Bolivarian Republic of);862;VEN;VE;Latin America and the Caribbean;LACRO
+Viet Nam;704;VNM;VN;East Asia and Pacific;EAPRO
+Wallis and Futuna Islands;876;WLF;WF;;
+Western Sahara;732;ESH;EH;;
+Yemen;887;YEM;YE;Middle East and North Africa;MENARO
+Zambia;894;ZMB;ZM;Eastern and Southern Africa;ESARO
+Zimbabwe;716;ZWE;ZW;Eastern and Southern Africa;ESARO
